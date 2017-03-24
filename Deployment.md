@@ -7,5 +7,10 @@ The basic setup is:
 - set up your Auth0 credentials, otherwise you're authenticating your instance with my users!
 - npm install to register the local serverless plugin
 - serverless deploy
+- serverless syncToS3
+- serverless DomainName
+
+### Errors
+Currently the serverless supplied example doesn't work out of the box. Working to resolve
 
     
