@@ -6,5 +6,6 @@ The basic setup is:
 - set up your AWS credentials
 - set up your Auth0 credentials, otherwise you're authenticating your instance with my users!
 - npm install to register the local serverless plugin
+- serverless deploy
 
     
