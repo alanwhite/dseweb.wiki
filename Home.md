@@ -1,4 +1,4 @@
-#Drum Score Editor Web Channel
+# Drum Score Editor Web Channel
 
 Drum Score Editor is desktop app for Windows and macOS that allows drummers to write scores for a number of genres based loosely around pipe band drumming notation as taught by the RSPBA. This repo hosts the web presence used to distribute the installer, documentation and allow optional purchase of licenses via PayPal.
 
