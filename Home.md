@@ -7,7 +7,7 @@ The website is implemented as a Single Page Application, using the Zurb Foundati
 Authentication is handled by Auth0, allowing a decoupling from underlying cloud provider mechanisms. PayPal is used to handle all payments in a way which takes care of any PCI compliance issues.
 
 The front and back end code is separated in order to allow easier integration with Travis-CI for managing deployment.
-Front end: <https://github.com/alanwhite/dseweb>
-Back end: <https://github.com/alanwhite/dseapi>
+- Front end: <https://github.com/alanwhite/dseweb>
+- Back end: <https://github.com/alanwhite/dseapi>
 
 Really happy to receive help with the front end stuff if you like, am not particularly experienced in the dark depths of javascript, css and so on.
