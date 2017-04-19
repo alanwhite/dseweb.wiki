@@ -19,7 +19,7 @@ To deploy any changes to the definition of the dev or prod stages
 - sls deploy --stage=dev|prod 
 
 To deploy the contents of /build
-- sis syncToS3 --stage=dev|prod
+- sls syncToS3 --stage=dev|prod
 
 Currently no safeguards prevent copying a /build that was constructed for dev into the prod cloud stack ... warning!
 
