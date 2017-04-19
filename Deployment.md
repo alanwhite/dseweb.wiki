@@ -11,6 +11,18 @@ The basic setup is:
 - serverless syncToS3
 - serverless DomainName
 
+### Staging
+To ensure the contents of /build point to the correct resources
+- gulp -stage=dev|prod
+
+To deploy any changes to the definition of the dev or prod stages
+- sls deploy --stage=dev|prod 
+
+To deploy the contents of /build
+- sis syncToS3 --stage=dev|prod
+
+Currently no safeguards prevent copying a /build that was constructed for dev into the prod cloud stack ... warning!
+
 ### Errors
 Currently the serverless supplied example doesn't work out of the box. Working to resolve
 
