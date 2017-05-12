@@ -13,7 +13,7 @@ The basic setup is:
 
 ### Staging
 To ensure the contents of /build point to the correct resources
-- gulp -stage=dev|prod
+- gulp --stage=dev|prod
 
 To deploy any changes to the definition of the dev or prod stages
 - sls deploy --stage=dev|prod 
